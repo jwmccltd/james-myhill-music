@@ -2,16 +2,16 @@
     <div class="container pt-5 pb-5">
         <div class="row">
             <div class="col-12 col-md-6 mb-2">
-                <img src="/images/latest-release/release-1.jpg" width="100%" />
+                <img src="/images/latest-release/slide-2.3.jpg" width="100%" />
             </div>
             <div class="col-12 col-md-6">
                 <p>Latest Release</p>
-                <h2>Strange Flowers</h2>
+                <h2>Laboratory</h2>
 
-                <p>An ambient, ethereal and sometimes melancholic piece of music that mixes bass guitars, with bass harmonics and synths including Irish bagpipes. The sounds used and the otherall composition was inspired by the concept of distant planets with fields of bizarre plant life.</p>
+                <p>A tension/industrial work using electronic effects, recorded guitar and some orchestral elements.</p>
 
                 <div class="mt-3">
-                    <a href="https://push.fm/fl/6ofm9pyj" target="_blank">
+                    <a href="https://push.fm/fl/at2lkjbb" target="_blank">
                         <button class="action-button toggle">Stream On Major Platforms</button>
                     </a>
                 </div>
