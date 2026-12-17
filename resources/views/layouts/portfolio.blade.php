@@ -1,6 +1,6 @@
 <div class="container-fluid" id="portfolio">
     <div class="container mt-3">
-        <h1>Portfolio / Credits</h1>
+        <h2>Portfolio / Credits</h2>
     </div>
 
     <div class="container mt-4 mb-4">

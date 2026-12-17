@@ -14,7 +14,7 @@ class HomeController extends Controller
         $displayData = [];
 
         $displayData[] = ['slide' => 'images/slide-folder/slides/slide-2.3.jpg', 'text' => ['Laboratory', 'Out Now!'], 'btn_text' => 'Listen Now', 'btn_action' => ['link' => 'https://push.fm/fl/at2lkjbb', 'target' => '_blank']];
-        $displayData[] = ['slide' => 'images/slide-folder/slides/slide-1.jpg', 'text' => ['Composer / Producer.', 'Electronica, Rock, Orchestral & Hybrid Genres.'], 'btn_text' => 'Selected Compositions', 'btn_action' => ['link' => 'https://on.soundcloud.com/EL3ys', 'target' => '_blank'], 'colours' => ['text_colour' => 'black', 'hover_text_colour' => 'white']];
+        $displayData[] = ['slide' => 'images/slide-folder/slides/slide-1.jpg', 'text' => ['Composer / Producer.', 'Electronica, Rock, Orchestral & Hybrid Genres.'], 'btn_text' => 'Portfolio / Selected Compositions', 'btn_action' => ['link' => route('portfolio'), 'target' => '_self'], 'colours' => ['text_colour' => 'black', 'hover_text_colour' => 'white']];
 
         $displayData = json_encode($displayData);
 

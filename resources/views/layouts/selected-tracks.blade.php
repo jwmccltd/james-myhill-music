@@ -1,6 +1,6 @@
 <div class="container-fluid black-box" id="selected-compositions">
     <div class="container mt-3">
-        <h1 class="white">Selected Compositions</h1>
+        <h2 class="text-white">Selected Compositions</h2>
     </div>
 
     <div class="container mt-4 mb-4">

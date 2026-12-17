@@ -14,16 +14,10 @@
         </a>
         <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
             <li class="nav-item">
-            <a class="nav-link {{ Request::path() !== 'playlists' ? 'active': '' }}" aria-current="page" href="/#" id="intro">Intro</a>
+            <a class="nav-link {{ Request::path() === '/' ? 'active': '' }}" aria-current="page" href="/">Main</a>
             </li>
             <li class="nav-item">
-                <a class="nav-link" href="/#" id="goto-latest">Latest</a>
-            </li>
-            <li class="nav-item">
-                <a class="nav-link" href="/#" id="goto-selected-compositions">Selected Compositions</a>
-            </li>
-            <li class="nav-item">
-                <a class="nav-link" href="/#" id="goto-portfolio">Portfolio / Credits</a>
+                <a class="nav-link {{ Request::path() === 'portfolio' ? 'active': '' }}" href="{{ route('portfolio') }}">Portfolio / Selected Compositions</a>
             </li>
             <li class="nav-item">
                 <a class="nav-link {{ Request::path() === 'playlists' ? 'active': '' }}" href="/playlists">Curated Playlists</a>

@@ -5,7 +5,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
         @vite(['resources/scss/app.scss', 'resources/js/app.js'])
         @stack('scripts')
-        <title>James Myhill</title>
+        <title>@yield('title', 'James Myhill')</title>
     </head>
     <body>
         @include('layouts.nav')
