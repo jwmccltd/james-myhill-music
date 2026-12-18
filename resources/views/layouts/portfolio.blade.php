@@ -16,11 +16,11 @@
         <p>Contributing composer</p>
     </div>
     <div class="container mt-4 mb-4">
-        <h5>Dance EDM Project (Unable Records) <a href="https://on.soundcloud.com/b6ewT" target="_blank">Listen</a> | <a href="https://www.unablerecords.com/" target="_blank">https://www.unablerecords.com/</a></h5>
+        <h5>Dance EDM Project (Unable Records)</h5>
         <p>Works for Hire composer</p>
     </div>
     <div class="container mt-4 mb-4">
-        <h5>Clown Town of Terror (Audio Zombine/Unable Records) <a href="https://open.spotify.com/album/3cagmhFVajbRWzaU1oo91l?si=Sc8FaCigRTiRX9JgSjmGDA" target="_blank">Listen</a> | <a href="https://www.unablerecords.com/" target="_blank">https://www.unablerecords.com/</a></h5>
+        <h5>Clown Town of Terror (Audio Zombine/Unable Records) <a href="https://open.spotify.com/album/3cagmhFVajbRWzaU1oo91l?si=Sc8FaCigRTiRX9JgSjmGDA" target="_blank">Listen</a></h5>
         <p>Contributing composer</p>
     </div>
 </div>
