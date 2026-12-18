@@ -12,6 +12,7 @@ class PortfolioPageTest extends TestCase
 
         $response->assertOk()
             ->assertSee('<title>Portfolio / Selected Compositions</title>', false)
+            ->assertSee('href="'.asset('favicon.svg').'"', false)
             ->assertSee('Portfolio / Selected Compositions')
             ->assertSee('Selected Compositions')
             ->assertSee('Portfolio / Credits')
