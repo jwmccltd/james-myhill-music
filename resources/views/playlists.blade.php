@@ -1,11 +1,16 @@
 @extends('layouts.main')
 
+@section('title', 'Curated Playlists | James Myhill Composer')
+
+@section('meta_description', 'Explore James Myhill’s curated playlists featuring electronica, dark cinematic music and alternative electric tracks.')
+
 @section('content')
 
 <div class="container-fluid" id="latest">
     <div class="container pt-5 pb-5">
         <div class="row">
             <div class="col-12">
+                <h1>Curated Playlists</h1>
                 <h2>In The Electronica Zone</h2>
                 <p>Music for focus, coding, mental stimulation. Instrumental or minimal vocals with electronic foundations.</p>
             </div>

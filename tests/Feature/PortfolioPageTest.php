@@ -11,7 +11,9 @@ class PortfolioPageTest extends TestCase
         $response = $this->get('/portfolio');
 
         $response->assertOk()
-            ->assertSee('<title>Portfolio / Selected Compositions</title>', false)
+            ->assertSee('<title>Film Composer Portfolio | James Myhill</title>', false)
+            ->assertSee('name="description"', false)
+            ->assertSee('rel="canonical"', false)
             ->assertSee('href="'.asset('favicon.svg').'"', false)
             ->assertSee('Portfolio / Selected Compositions')
             ->assertSee('Selected Compositions')

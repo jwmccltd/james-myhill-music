@@ -2,25 +2,22 @@
 
 namespace App\Http\Controllers;
 
-use Illuminate\Http\Request;
 use Illuminate\View\View;
 
 class HomeController extends Controller
 {
-    public function home() : View
+    public function home(): View
     {
 
-        //Array of display data for Vue component
+        // Array of display data for Vue component
         $displayData = [];
 
         $displayData[] = ['slide' => 'images/slide-folder/slides/slide-2.3.jpg', 'text' => ['Laboratory', 'Out Now!'], 'btn_text' => 'Listen Now', 'btn_action' => ['link' => 'https://push.fm/fl/at2lkjbb', 'target' => '_blank']];
-        $displayData[] = ['slide' => 'images/slide-folder/slides/slide-1.jpg', 'text' => ['Composer / Producer.', 'Electronica, Rock, Orchestral & Hybrid Genres.'], 'btn_text' => 'Portfolio / Selected Compositions', 'btn_action' => ['link' => route('portfolio'), 'target' => '_self'], 'colours' => ['text_colour' => 'black', 'hover_text_colour' => 'white']];
+        $displayData[] = ['slide' => 'images/slide-folder/slides/slide-1.jpg', 'text' => ['Composer & Film Composer.', 'Orchestral, Electronic, Rock & Hybrid Music.'], 'btn_text' => 'Portfolio / Selected Compositions', 'btn_action' => ['link' => route('portfolio'), 'target' => '_self'], 'colours' => ['text_colour' => 'black', 'hover_text_colour' => 'white']];
 
         $displayData = json_encode($displayData);
 
         return view('home', compact(['displayData']));
 
     }
-
-
 }
